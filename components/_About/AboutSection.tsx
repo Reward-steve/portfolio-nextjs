@@ -23,16 +23,10 @@ export default function AboutSection() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.2 }}
           >
-            I'm a Frontend Developer with over a year of hands-on experience
-            building responsive, high-performance web interfaces. My work
-            focuses on clean UI design, intuitive user flows, and modern
-            development practices using React, TypeScript, and Tailwind CSS.
+      I build web interfaces that are fast, simple to use, and structured properly under the hood. Most of my work is done with React, TypeScript, and Tailwind CSS, where I focus on building reusable components and clean layouts that work well across devices.
             <br />
             <br />
-            I've built data-driven apps such as a country insights platform,
-            recipe discovery websites, and modern landing pages for fashion
-            brands. My goal is to solve real problems with scalable code and
-            clear user experience.
+     Over the past year, I’ve been building and experimenting with real projects — from a country data exploration app that works with external APIs to recipe discovery platforms and brand landing pages. These projects helped me improve how I structure applications, manage state, and turn raw data into usable interfaces.
           </m.p>
 
           {/* What Drives Me */}
