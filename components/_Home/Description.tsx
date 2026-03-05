@@ -8,7 +8,7 @@ import Link from "next/link";
 
 export default function Description() {
   const text =
-    "I specialize in crafting responsive, high-performance websites using React, TypeScript, and modern UI libraries.";
+    "I build responsive, fast web applications with React and TypeScript, focusing on clean, intuitive interfaces.";
   const [displayedText, setDisplayedText] = useState("");
   const [index, setIndex] = useState(0);
 
